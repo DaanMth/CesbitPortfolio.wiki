@@ -17,3 +17,4 @@ Rik and Jeroen noticed quickly that I am a very creative person, and they give m
 Cesbit is keen on making the best products. Their products are robust and scalable. They don’t believe in fixed deadlines, so the employees don’t have to feel pressured to finish something at a specific time. For me, this took some getting used to as my study focuses on delivering on time.
 
 Furthermore, the people who work at cesbit are enthusiastic about what they make and passionate about what they do. Because of this, they are also very eager to help you out when needed; they don’t believe in stupid questions and will always be open to help when needed.
+
