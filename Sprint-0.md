@@ -5,5 +5,7 @@ little  for the company in which I asked questions about how the internship woul
 
 I also started making a [Research](https://github.com/DaanMth/CesbitPortfolio/files/9810750/Werking_Flow.docx) document on how the flow should work, I wanted to put this down on paper so it was clear for everyone included what I was supposed to make and how the things I will be making should work. I put this down together with Jeroen as he had more knowledge about the functionalities and a pretty clear idea on how he wanted it to look. 
 
-After that I wanted to research the 'rivals' and what their pro's and cons were. One of the biggest flow tools application is Dovetail, so I made a  [research document](https://github.com/DaanMth/CesbitPortfolio/files/9810816/Research_Document_Dovetail_ENG.docx) for this studying their ways and trying to figure out where their disadvantages layed.
+After that I wanted to research the 'rivals' and what their pro's and cons were. One of the biggest flow tools application is Dovetail, so I made a   
+[research document](https://github.com/DaanMth/CesbitPortfolio/files/9810836/Research_Document_Dovetail_ENG.pdf)
+for this studying their ways and trying to figure out where their disadvantages layed.
 
