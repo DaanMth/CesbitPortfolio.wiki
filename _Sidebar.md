@@ -1,6 +1,6 @@
 # Introduction
 
-* [Introduction](https://github.com/DaanMth/CesbitPortfolio/wiki/Introduction)
+* [Introduction](https://github.com/DaanMth/CesbitPortfolio/wiki/Home)
 
 # Sprints
 
